@@ -33,8 +33,22 @@ pets/
 - 八方向跑动，左右分别绘制。另有 16 个注视方向和一个正视格。
 - 透明无损 WebP 图集为 1536 × 3536 像素，每格 192 × 208 像素。15 组四帧动画加上注视和正视，共占用 77 格。
 
-## 创作说明
+## 创作说明与版权声明
 
-本项目为个人同人作品，与游戏官方及 OpenAI 无隶属或背书关系。像素图参照角色设定图及动作 GIF，使用 ImageGen 辅助绘制，并在 Codex 中完成分帧、对齐和检查。
+本项目是《酒鬼女神的酒诡》（Drunken Goddess Reflux）的个人非官方二次创作，供同好免费交流与分享。项目与游戏开发商、发行商及 OpenAI 均无隶属关系，也未获得上述各方的官方背书。
 
-原作角色与相关知识产权归 Alliance Arts Inc. 及相应权利人所有。原角色设计为 odyk。本仓库不包含数字画集、原始 GIF 或设定图。有关二次创作与再利用，请参阅 [Alliance Arts 官方二次创作指南](https://alliance-arts.co.jp/zh-CN/news-detail/2795/)。
+### 制作方式
+
+制作时，将角色设定图和从动作 GIF 中选取的关键帧作为参考图输入 ImageGen，生成像素角色与动画素材。随后在 Codex 中完成分帧、对齐、图集组装和适配检查。
+
+制作过程中未自行训练或微调生成式 AI 模型，也未制作角色专属 LoRA。
+
+### 权利归属
+
+- 原作《酒鬼女神的酒诡》（Drunken Goddess Reflux）
+- 原角色设计由 odyk 担任
+- 原作角色及相关知识产权归 Alliance Arts Inc. 及相应权利人所有
+
+本仓库仅提供像素伙伴、配置文件、动作预览及说明，不分发原作数字画集、官方设定图或原始动画 GIF。公开本项目不代表授予任何原作相关知识产权许可。
+
+有关二次创作与再利用，请参阅 [Alliance Arts 官方二次创作指南](https://alliance-arts.co.jp/zh-CN/news-detail/2795/)。如有权利相关问题，欢迎通过 [GitHub Issues](https://github.com/Morgan112113/Femme-Soule-Codex-Pet/issues) 联系，我会配合处理。

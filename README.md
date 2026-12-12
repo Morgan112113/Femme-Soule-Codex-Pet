@@ -1,0 +1,40 @@
+# 梵醺儿 · Femme Soule for Codex
+
+《酒鬼女神的酒诡》（Drunken Goddess Reflux）的非官方二次创作。为支持 V3 自定义伙伴的 Codex 桌面版制作。
+
+梵醺儿会在你工作时敲敲手指，等你确认时歪头合掌，打招呼时举起一杯粉色饮料。
+
+![梵醺儿的举杯、跳跃、日常动作、八方向跑动和注视预览](preview.gif)
+
+## 安装
+
+1. 打开本仓库的 **Releases**，在最新版的 **Assets** 下下载 `femme-soule-codex-pet-v1.0.0.zip`。
+2. 解压后，将整个 `femme-soule` 文件夹复制到下方的伙伴目录。如果已有同名文件夹，请先备份。
+3. 在 Codex 设置的智能伙伴列表中选择 **梵醺儿**。如果列表没有更新，刷新自定义伙伴或重启 Codex。
+
+| 系统或配置 | 伙伴目录 |
+| --- | --- |
+| Windows | `%USERPROFILE%\.codex\pets\` |
+| macOS / Linux | `~/.codex/pets/` |
+| 自定义 CODEX_HOME | 该目录下的 `pets` 文件夹 |
+
+复制后，确认目录层级如下。也可以直接从本仓库复制 [femme-soule](femme-soule/) 文件夹。
+
+```text
+pets/
+└── femme-soule/
+    ├── pet.json
+    └── spritesheet.webp
+```
+
+## 动作与格式
+
+- 日常动作包括待机眨眼、举杯问候、跳跃、失误、等待、工作和检查。
+- 八方向跑动，左右分别绘制。另有 16 个注视方向和一个正视格。
+- 透明无损 WebP 图集为 1536 × 3536 像素，每格 192 × 208 像素。15 组四帧动画加上注视和正视，共占用 77 格。
+
+## 创作说明
+
+本项目为个人同人作品，与游戏官方及 OpenAI 无隶属或背书关系。像素图参照角色设定图及动作 GIF，使用 ImageGen 辅助绘制，并在 Codex 中完成分帧、对齐和检查。
+
+原作角色与相关知识产权归 Alliance Arts Inc. 及相应权利人所有。原角色设计为 odyk。本仓库不包含数字画集、原始 GIF 或设定图。有关二次创作与再利用，请参阅 [Alliance Arts 官方二次创作指南](https://alliance-arts.co.jp/zh-CN/news-detail/2795/)。
